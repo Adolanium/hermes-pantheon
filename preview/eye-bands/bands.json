@@ -1,0 +1,271 @@
+{
+ "olympus": {
+  "file": "olympus.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#5c5ab2",
+   "#dedefc"
+  ],
+  "reference": [
+   19,
+   75,
+   82,
+   20
+  ]
+ },
+ "hera": {
+  "file": "hera.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#1f5fb5",
+   "#e2efff"
+  ],
+  "reference": [
+   16,
+   84,
+   88,
+   22
+  ]
+ },
+ "poseidon": {
+  "file": "poseidon.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#2f8f86",
+   "#ddf8f2"
+  ],
+  "reference": [
+   14,
+   76,
+   94,
+   24
+  ]
+ },
+ "demeter": {
+  "file": "demeter.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#a58a3c",
+   "#2b2006"
+  ],
+  "reference": [
+   16,
+   85,
+   81,
+   20
+  ]
+ },
+ "athena": {
+  "file": "athena.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#6f7f3a",
+   "#ecf2d8"
+  ],
+  "reference": [
+   4,
+   85,
+   82,
+   20
+  ]
+ },
+ "apollo": {
+  "file": "apollo.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#6f8db3",
+   "#0d1b30"
+  ],
+  "reference": [
+   8,
+   85,
+   104,
+   26
+  ]
+ },
+ "artemis": {
+  "file": "artemis.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#6d806f",
+   "#121a14"
+  ],
+  "reference": [
+   16,
+   77,
+   88,
+   22
+  ]
+ },
+ "mars": {
+  "file": "mars.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#a3121e",
+   "#ffd4d6"
+  ],
+  "reference": [
+   8,
+   73,
+   94,
+   24
+  ]
+ },
+ "aphrodite": {
+  "file": "aphrodite.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#a8466e",
+   "#ffe2ec"
+  ],
+  "reference": [
+   17,
+   71,
+   87,
+   22
+  ]
+ },
+ "hephaestus": {
+  "file": "hephaestus.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#9a4a1c",
+   "#f4e6d8"
+  ],
+  "reference": [
+   17,
+   61,
+   90,
+   22
+  ]
+ },
+ "hestia": {
+  "file": "hestia.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#b0705a",
+   "#2a140a"
+  ],
+  "reference": [
+   4,
+   76,
+   90,
+   22
+  ]
+ },
+ "dionysus": {
+  "file": "dionysus.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#8a2c9e",
+   "#f9e0ff"
+  ],
+  "reference": [
+   18,
+   72,
+   104,
+   26
+  ]
+ },
+ "caduceus": {
+  "file": "caduceus.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#8a7f6a",
+   "#14110c"
+  ],
+  "reference": [
+   8,
+   86,
+   96,
+   24
+  ]
+ },
+ "hades": {
+  "file": "hades.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#a8401c",
+   "#ffcaad"
+  ],
+  "reference": [
+   7,
+   64,
+   86,
+   22
+  ]
+ },
+ "nyx": {
+  "file": "nyx.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#f2f2f2"
+  ],
+  "reference": [
+   8,
+   65,
+   94,
+   24
+  ]
+ },
+ "helios": {
+  "file": "helios.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#b07a1e",
+   "#ffebbc"
+  ],
+  "reference": [
+   19,
+   74,
+   95,
+   24
+  ]
+ },
+ "selene": {
+  "file": "selene.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#6a7a96",
+   "#e9eef6"
+  ],
+  "reference": [
+   15,
+   74,
+   90,
+   22
+  ]
+ },
+ "medusa": {
+  "file": "medusa.png",
+  "width": 120,
+  "height": 30,
+  "inks": [
+   "#3fa34d",
+   "#e4ffd8"
+  ],
+  "reference": [
+   10,
+   76,
+   90,
+   22
+  ]
+ }
+}

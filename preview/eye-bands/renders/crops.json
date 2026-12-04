@@ -1,0 +1,110 @@
+{
+ "olympus": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.45,
+  "w": 1.0
+ },
+ "hera": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.45,
+  "w": 1.0
+ },
+ "poseidon": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.5,
+  "w": 1.0
+ },
+ "demeter": {
+  "attempt": 1,
+  "cx": 0.45,
+  "cy": 0.48,
+  "w": 0.9
+ },
+ "athena": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.45,
+  "w": 1.0
+ },
+ "apollo": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.42,
+  "w": 1.0
+ },
+ "artemis": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.45,
+  "w": 1.0
+ },
+ "mars": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.4,
+  "w": 1.0
+ },
+ "aphrodite": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.5,
+  "w": 1.0
+ },
+ "hephaestus": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.5,
+  "w": 1.0
+ },
+ "hestia": {
+  "attempt": 2,
+  "cx": 0.44,
+  "cy": 0.44,
+  "w": 0.85
+ },
+ "dionysus": {
+  "attempt": 1,
+  "cx": 0.5,
+  "cy": 0.5,
+  "w": 1.0
+ },
+ "caduceus": {
+  "attempt": 1,
+  "cx": 0.57,
+  "cy": 0.52,
+  "w": 0.86
+ },
+ "hades": {
+  "attempt": 2,
+  "cx": 0.5,
+  "cy": 0.5,
+  "w": 1.0
+ },
+ "nyx": {
+  "attempt": 3,
+  "cx": 0.45,
+  "cy": 0.46,
+  "w": 0.8
+ },
+ "helios": {
+  "attempt": 2,
+  "cx": 0.44,
+  "cy": 0.47,
+  "w": 0.84
+ },
+ "selene": {
+  "attempt": 2,
+  "cx": 0.5,
+  "cy": 0.45,
+  "w": 1.0
+ },
+ "medusa": {
+  "attempt": 3,
+  "cx": 0.5,
+  "cy": 0.44,
+  "w": 1.0
+ }
+}
