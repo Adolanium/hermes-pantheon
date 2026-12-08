@@ -12,7 +12,7 @@
   Each one has its own myth, its own palette and its own lettering, drawn in dithered marble.
   Install once and switch with a word.
 
-  <sub>FOR <a href="https://github.com/NousResearch/hermes-agent">HERMES DESKTOP</a> &nbsp;·&nbsp; COMMUNITY THEMES &nbsp;·&nbsp; VERSION 0.3.0</sub>
+  <sub>FOR <a href="https://github.com/NousResearch/hermes-agent">HERMES DESKTOP</a> &nbsp;·&nbsp; COMMUNITY THEMES &nbsp;·&nbsp; VERSION 0.5.0</sub>
 
   <br /><br />
 
@@ -26,7 +26,7 @@
 
 You need Hermes Desktop 0.22.2 or later. You don't need a terminal.
 
-**1. Install.** In Hermes Desktop, open **Capabilities → Plugins** and click **Install from Git**. Paste this address, click **Review repository**, then install:
+**1. Install.** In Hermes Desktop, open **Hermes Market → Plugins** (**Capabilities → Plugins** in the classic interface) and click **Install from Git**. Paste this address, click **Review repository**, then install:
 
 ```text
 https://github.com/Adolanium/hermes-pantheon
@@ -45,7 +45,7 @@ If it asks whether to enable the plugin, either answer works. That switch is for
 
 </details>
 
-**2. Turn it on.** **Pantheon** now appears in **Capabilities → Plugins**. Flip its **Desktop** switch on. Desktop plugins installed from a package start turned off, and this is the step people miss.
+**2. Turn it on.** **Pantheon** now appears in **Hermes Market → Plugins**. Flip its **Desktop** switch on. Desktop plugins installed from a package start turned off, and this is the step people miss.
 
 **3. Pick a god.** Type this in the message box and press Enter:
 
@@ -59,16 +59,16 @@ The whole app changes on the spot, with no restart. Try `/skin hades` next, or p
 
 Click a card to see the full window.
 
-| [![Olympus: deep indigo, Zeus reaching for the stars](media/cards/olympus.png?v=0.3.0)](media/shots/olympus.png?v=0.3.0) | [![Hera: cobalt and gold, the queen of the gods](media/cards/hera.png?v=0.3.0)](media/shots/hera.png?v=0.3.0) |
+| [![Olympus: deep indigo, Zeus reaching for the stars](media/cards/olympus.png?v=0.5.0)](media/shots/olympus.png?v=0.5.0) | [![Hera: cobalt and gold, the queen of the gods](media/cards/hera.png?v=0.5.0)](media/shots/hera.png?v=0.5.0) |
 |:---:|:---:|
-| [![Poseidon: abyssal teal and seafoam, the trident raised](media/cards/poseidon.png?v=0.3.0)](media/shots/poseidon.png?v=0.3.0) | [![Demeter: wheat on cream, the goddess of the harvest](media/cards/demeter.png?v=0.3.0)](media/shots/demeter.png?v=0.3.0) |
-| [![Athena: olive and sage, wisdom with a spear](media/cards/athena.png?v=0.3.0)](media/shots/athena.png?v=0.3.0) | [![Apollo: sky and lyre gold, the god of light and song](media/cards/apollo.png?v=0.3.0)](media/shots/apollo.png?v=0.3.0) |
-| [![Artemis: silver birch and forest green, the huntress](media/cards/artemis.png?v=0.3.0)](media/shots/artemis.png?v=0.3.0) | [![Ares: crimson on iron, the god of war](media/cards/mars.png?v=0.3.0)](media/shots/mars.png?v=0.3.0) |
-| [![Aphrodite: wine and rose, born from the sea foam](media/cards/aphrodite.png?v=0.3.0)](media/shots/aphrodite.png?v=0.3.0) | [![Hephaestus: iron and molten orange, the forge god at work](media/cards/hephaestus.png?v=0.3.0)](media/shots/hephaestus.png?v=0.3.0) |
-| [![Hestia: hearth clay on warm cream, the keeper of the fire](media/cards/hestia.png?v=0.3.0)](media/shots/hestia.png?v=0.3.0) | [![Dionysus: wine and vine, the god of revelry](media/cards/dionysus.png?v=0.3.0)](media/shots/dionysus.png?v=0.3.0) |
-| [![Caduceus: parchment and ink, the messenger in flight](media/cards/caduceus.png?v=0.3.0)](media/shots/caduceus.png?v=0.3.0) | [![Hades: charcoal and ember, the lord of the underworld](media/cards/hades.png?v=0.3.0)](media/shots/hades.png?v=0.3.0) |
-| [![Nyx: pure 1-bit night, the goddess under her starfield](media/cards/nyx.png?v=0.3.0)](media/shots/nyx.png?v=0.3.0) | [![Helios: bronze and gold, the sun chariot at full gallop](media/cards/helios.png?v=0.3.0)](media/shots/helios.png?v=0.3.0) |
-| [![Selene: slate and silver, the moon rising](media/cards/selene.png?v=0.3.0)](media/shots/selene.png?v=0.3.0) | [![Medusa: black and acid green, the gorgon's stare](media/cards/medusa.png?v=0.3.0)](media/shots/medusa.png?v=0.3.0) |
+| [![Poseidon: abyssal teal and seafoam, the trident raised](media/cards/poseidon.png?v=0.5.0)](media/shots/poseidon.png?v=0.5.0) | [![Demeter: wheat on cream, the goddess of the harvest](media/cards/demeter.png?v=0.5.0)](media/shots/demeter.png?v=0.5.0) |
+| [![Athena: olive and sage, wisdom with a spear](media/cards/athena.png?v=0.5.0)](media/shots/athena.png?v=0.5.0) | [![Apollo: sky and lyre gold, the god of light and song](media/cards/apollo.png?v=0.5.0)](media/shots/apollo.png?v=0.5.0) |
+| [![Artemis: silver birch and forest green, the huntress](media/cards/artemis.png?v=0.5.0)](media/shots/artemis.png?v=0.5.0) | [![Ares: crimson on iron, the god of war](media/cards/mars.png?v=0.5.0)](media/shots/mars.png?v=0.5.0) |
+| [![Aphrodite: wine and rose, born from the sea foam](media/cards/aphrodite.png?v=0.5.0)](media/shots/aphrodite.png?v=0.5.0) | [![Hephaestus: iron and molten orange, the forge god at work](media/cards/hephaestus.png?v=0.5.0)](media/shots/hephaestus.png?v=0.5.0) |
+| [![Hestia: hearth clay on warm cream, the keeper of the fire](media/cards/hestia.png?v=0.5.0)](media/shots/hestia.png?v=0.5.0) | [![Dionysus: wine and vine, the god of revelry](media/cards/dionysus.png?v=0.5.0)](media/shots/dionysus.png?v=0.5.0) |
+| [![Caduceus: parchment and ink, the messenger in flight](media/cards/caduceus.png?v=0.5.0)](media/shots/caduceus.png?v=0.5.0) | [![Hades: charcoal and ember, the lord of the underworld](media/cards/hades.png?v=0.5.0)](media/shots/hades.png?v=0.5.0) |
+| [![Nyx: pure 1-bit night, the goddess under her starfield](media/cards/nyx.png?v=0.5.0)](media/shots/nyx.png?v=0.5.0) | [![Helios: bronze and gold, the sun chariot at full gallop](media/cards/helios.png?v=0.5.0)](media/shots/helios.png?v=0.5.0) |
+| [![Selene: slate and silver, the moon rising](media/cards/selene.png?v=0.5.0)](media/shots/selene.png?v=0.5.0) | [![Medusa: black and acid green, the gorgon's stare](media/cards/medusa.png?v=0.5.0)](media/shots/medusa.png?v=0.5.0) |
 
 ## Switch any time
 
@@ -120,7 +120,8 @@ The skins are generated from the same art as the Desktop themes: `python3 cli/bu
 - **The art lives inside the plugin.** Every statue is a dithered image packed into `plugin.js`, and the fonts (IBM Plex) are bundled too, so themes switch instantly and work fully offline.
 - **Your light or dark setting can't break the art.** Each theme keeps its own palette in both modes. Five are light (Demeter, Apollo, Artemis, Hestia and Caduceus); the other thirteen are dark.
 - **The accent picker still works.** Pick a custom accent in Settings and the theme keeps its art and framing.
-- **The chat stays readable.** The art sits in the sidebar and the empty new-session screen. Once a conversation starts, it's text on a calm ground.
+- **The art steps down on shorter windows.** Below 1080px tall the bust shrinks to three quarters and the collage gives way to a band with the statue's eye (thanks to @Taelyos for the eye rectangles and the spec, #6). Below 860px only the bust stays, and below 720px it is half size.
+- **The chat stays readable.** The art sits in the sidebar and an empty new chat. Once a conversation starts, it's text on a calm ground.
 
 ## Update or remove
 
@@ -129,22 +130,33 @@ hermes plugins update hermes-pantheon
 hermes plugins remove hermes-pantheon
 ```
 
-Or use **Capabilities → Plugins**: switch **Pantheon** off to hide the themes, or remove it from there. If a Pantheon theme was active, Hermes goes back to its default theme.
+Or use **Hermes Market → Plugins**: switch **Pantheon** off to hide the themes, or remove it from there. If a Pantheon theme was active, Hermes goes back to its default theme.
 
 ## What it touches
 
 - **Theme registration** through the Desktop plugin SDK, the same way any theme plugin adds itself to the picker.
-- **Style rules** that apply only while a Pantheon theme is active, and disappear when you switch away.
-- **IBM Plex Sans and IBM Plex Mono** for the interface, plus one display face per god for the HERMES AGENT wordmark, all bundled inside the plugin under the [SIL Open Font License](LICENSES).
+- **Style rules** that apply only while a Pantheon theme is active, and disappear when you switch away. Colours, fonts and the terminal palette are the theme's own tokens; in the redesigned interface the rules also set Desktop's design tokens for the accent, the display face, the composer and the dividers.
+- **Following the terminal skin.** While a `pantheon-<god>` terminal skin is active, Desktop switches to that god's full theme. The plugin reads the active theme with the SDK's `useTheme` and switches with `requestTheme`.
+- **IBM Plex Sans and IBM Plex Mono** for the interface, plus one display face per god for the headings of the redesigned interface, all bundled inside the plugin under the [SIL Open Font License](LICENSES).
 
 It makes no network requests, adds no agent tools, hooks, background processes or settings, and reads none of your data.
 
-The bracketed tabs, dotted rules and placement of the art style Hermes Desktop's own markup, because the plugin SDK has no slots for decoration yet. If a Desktop update renames that markup, those touches fall back to the plain palette. Nothing else breaks.
+A few touches still style Hermes Desktop's own markup, because the plugin SDK has no slot for them yet:
+
+| Touch | Desktop markup it styles | SDK seam that would replace it |
+| --- | --- | --- |
+| Sidebar art (bust and floor) | the sidebar pane, `[data-tree-group]:has([data-slot="sidebar"])` | a theme art field for the sidebar's head and foot |
+| Art over an empty new chat | `.discovery-landing-greeting` (redesigned), `.brand-wing` (classic) | a theme art field for the empty chat |
+| Bracketed active tab | `[data-tree-tab]` | a tab decoration token |
+| Rail name kept in the app's face | `.portal-nav-brand` | a brand font token separate from the display face |
+
+If a Desktop update renames that markup, those touches fall back to the plain palette. Nothing else breaks.
 
 ## Compatibility
 
 | Hermes Desktop | Platform | Status |
 | --- | --- | --- |
+| 0.23.6 (main 2911cdc4), redesigned and classic interface | macOS 27 (Apple silicon) | Tested |
 | 0.22.2 | Windows 11 | Tested |
 | 0.22.2 | Linux (Ubuntu 26.04, GNOME on Wayland) | Tested |
 | 0.22.4 | macOS 26 (Apple silicon) | Tested |
